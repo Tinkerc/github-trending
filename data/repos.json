@@ -109,7 +109,7 @@
       "first_seen": "2026-11-14",
       "full_name": "addyosmani/agent-skills",
       "language": "JavaScript",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/addyosmani/agent-skills"
     },
     "adewaskar/jarvis": {
@@ -141,7 +141,7 @@
       "first_seen": "2026-11-14",
       "full_name": "affaan-m/ECC",
       "language": "JavaScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/affaan-m/ECC"
     },
     "ag-ui-protocol/ag-ui": {
@@ -205,7 +205,7 @@
       "first_seen": "2026-12-09",
       "full_name": "ahmedkhaleel2004/gitdiagram",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/ahmedkhaleel2004/gitdiagram"
     },
     "ahujasid/mcp-for-blender": {
@@ -349,7 +349,7 @@
       "first_seen": "2026-11-15",
       "full_name": "andrewyng/openworker",
       "language": "Python",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/andrewyng/openworker"
     },
     "andreypavlenko/fermata": {
@@ -400,6 +400,14 @@
       "last_seen": "2026-11-19",
       "url": "https://github.com/ansible/ansible"
     },
+    "anthropics/claude-code": {
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "first_seen": "2026-12-11",
+      "full_name": "anthropics/claude-code",
+      "language": "TypeScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/anthropics/claude-code"
+    },
     "anthropics/claude-code-security-review": {
       "description": "An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.",
       "first_seen": "2026-11-19",
@@ -421,7 +429,7 @@
       "first_seen": "2026-11-14",
       "full_name": "anthropics/claude-quickstarts",
       "language": "Python",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/anthropics/claude-quickstarts"
     },
     "anthropics/formal-math": {
@@ -464,6 +472,14 @@
       "last_seen": "2026-12-04",
       "url": "https://github.com/apache/airflow"
     },
+    "apache/beam": {
+      "description": "Apache Beam is a unified programming model for Batch and Streaming data processing.",
+      "first_seen": "2026-12-11",
+      "full_name": "apache/beam",
+      "language": "Java",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/apache/beam"
+    },
     "apache/camel": {
       "description": "Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.",
       "first_seen": "2026-12-05",
@@ -504,12 +520,20 @@
       "last_seen": "2026-12-09",
       "url": "https://github.com/apache/flink"
     },
+    "apache/fluss": {
+      "description": "Apache Fluss is a streaming storage built for real-time analytics.",
+      "first_seen": "2026-12-11",
+      "full_name": "apache/fluss",
+      "language": "Java",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/apache/fluss"
+    },
     "apache/iceberg": {
       "description": "Apache Iceberg",
       "first_seen": "2026-11-14",
       "full_name": "apache/iceberg",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/apache/iceberg"
     },
     "apache/kafka": {
@@ -533,7 +557,7 @@
       "first_seen": "2026-11-20",
       "full_name": "apache/nifi",
       "language": "Java",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/apache/nifi"
     },
     "apache/polaris": {
@@ -584,6 +608,14 @@
       "last_seen": "2026-11-14",
       "url": "https://github.com/apache/zookeeper"
     },
+    "apify/apify-mcp-server": {
+      "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
+      "first_seen": "2026-12-11",
+      "full_name": "apify/apify-mcp-server",
+      "language": "TypeScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/apify/apify-mcp-server"
+    },
     "appwrite/appwrite": {
       "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "first_seen": "2026-11-19",
@@ -599,6 +631,14 @@
       "language": "Go",
       "last_seen": "2026-11-19",
       "url": "https://github.com/aquasecurity/trivy"
+    },
+    "ar9av/obsidian-wiki": {
+      "description": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents",
+      "first_seen": "2026-12-11",
+      "full_name": "Ar9av/obsidian-wiki",
+      "language": "Python",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/Ar9av/obsidian-wiki"
     },
     "argoproj/argo-cd": {
       "description": "Declarative Continuous Deployment for Kubernetes",
@@ -621,7 +661,7 @@
       "first_seen": "2026-12-06",
       "full_name": "ArnasDon/wacrm",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/ArnasDon/wacrm"
     },
     "arvinlovegood/go-stock": {
@@ -792,12 +832,28 @@
       "last_seen": "2026-12-04",
       "url": "https://github.com/bendlang/bend"
     },
+    "bennettxai/founderos": {
+      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+      "first_seen": "2026-12-11",
+      "full_name": "Bennettxai/FounderOS",
+      "language": "TypeScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/Bennettxai/FounderOS"
+    },
+    "bex-co/bex": {
+      "description": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+      "first_seen": "2026-12-11",
+      "full_name": "bex-co/bex",
+      "language": "Go",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/bex-co/bex"
+    },
     "bilawalsidhu/gods-eye-view": {
       "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
       "first_seen": "2026-11-17",
       "full_name": "bilawalsidhu/gods-eye-view",
       "language": "JavaScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/bilawalsidhu/gods-eye-view"
     },
     "billionmail/billionmail": {
@@ -813,7 +869,7 @@
       "first_seen": "2026-12-05",
       "full_name": "bitcoin/bitcoin",
       "language": "C++",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/bitcoin/bitcoin"
     },
     "bittersecurity/decepticon": {
@@ -821,7 +877,7 @@
       "first_seen": "2026-12-05",
       "full_name": "BitterSecurity/Decepticon",
       "language": "Python",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/BitterSecurity/Decepticon"
     },
     "bkerler/mtkclient": {
@@ -871,6 +927,14 @@
       "language": "Python",
       "last_seen": "2026-11-16",
       "url": "https://github.com/bojieli/ai-infra-book"
+    },
+    "bookorbit/bookorbit": {
+      "description": "BookOrbit: Your Reading Space",
+      "first_seen": "2026-12-11",
+      "full_name": "bookorbit/bookorbit",
+      "language": "TypeScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/bookorbit/bookorbit"
     },
     "braedonsaunders/codeflow": {
       "description": "Paste any GitHub URL → interactive architecture map. See how files connect, find what breaks if you change something. No install, no accounts — runs entirely in your browser.",
@@ -941,7 +1005,7 @@
       "first_seen": "2026-12-07",
       "full_name": "CarterPerez-dev/Cybersecurity-Projects",
       "language": "Go",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects"
     },
     "cathrynlavery/diagram-design": {
@@ -1101,7 +1165,7 @@
       "first_seen": "2026-11-20",
       "full_name": "CoolDude2349/Offline-HTML-Games-Pack",
       "language": "HTML",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/CoolDude2349/Offline-HTML-Games-Pack"
     },
     "copilotkit/copilotkit": {
@@ -1173,7 +1237,7 @@
       "first_seen": "2026-11-18",
       "full_name": "cursor/plugins",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/cursor/plugins"
     },
     "cursortouch/windows-mcp": {
@@ -1205,7 +1269,7 @@
       "first_seen": "2026-11-18",
       "full_name": "datawhalechina/Agent-Learning-Hub",
       "language": "HTML",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/datawhalechina/Agent-Learning-Hub"
     },
     "datawhalechina/hello-agents": {
@@ -1381,7 +1445,7 @@
       "first_seen": "2026-11-27",
       "full_name": "egoist/mygo",
       "language": "Go",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/egoist/mygo"
     },
     "elastic/elasticsearch": {
@@ -1389,7 +1453,7 @@
       "first_seen": "2026-11-17",
       "full_name": "elastic/elasticsearch",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/elastic/elasticsearch"
     },
     "elastic/kibana": {
@@ -1424,6 +1488,14 @@
       "last_seen": "2026-12-07",
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
+    "elie222/inbox-zero": {
+      "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+      "first_seen": "2026-12-11",
+      "full_name": "elie222/inbox-zero",
+      "language": "TypeScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/elie222/inbox-zero"
+    },
     "elie222/rakazo": {
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "first_seen": "2026-11-17",
@@ -1456,12 +1528,20 @@
       "last_seen": "2026-12-07",
       "url": "https://github.com/eslint/eslint"
     },
+    "etcd-io/etcd": {
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "first_seen": "2026-12-11",
+      "full_name": "etcd-io/etcd",
+      "language": "Go",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/etcd-io/etcd"
+    },
     "eternity4719/howtolivebetter": {
       "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
       "first_seen": "2026-11-14",
       "full_name": "eternity4719/HowToLiveBetter",
       "language": "HTML",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/eternity4719/HowToLiveBetter"
     },
     "ethanplusai/sellbird": {
@@ -1525,7 +1605,7 @@
       "first_seen": "2026-12-05",
       "full_name": "figma/mcp-server-guide",
       "language": "Python",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/figma/mcp-server-guide"
     },
     "filosottile/age": {
@@ -1581,7 +1661,7 @@
       "first_seen": "2026-11-17",
       "full_name": "floci-io/floci",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/floci-io/floci"
     },
     "fluxcd/flux2": {
@@ -1589,7 +1669,7 @@
       "first_seen": "2026-12-08",
       "full_name": "fluxcd/flux2",
       "language": "Go",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/fluxcd/flux2"
     },
     "flyhero/antumi": {
@@ -1599,6 +1679,14 @@
       "language": "TypeScript",
       "last_seen": "2026-12-06",
       "url": "https://github.com/flyhero/antumi"
+    },
+    "forcedotcom/sf-skills": {
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "first_seen": "2026-12-11",
+      "full_name": "forcedotcom/sf-skills",
+      "language": "Python",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/forcedotcom/sf-skills"
     },
     "fossology/fossology": {
       "description": "FOSSology is an open source license compliance software system and toolkit. As a toolkit you can run license, copyright and export control scans from the command line. As a system, a database and web ui are provided to give you a compliance workflow. License, copyright and export scanners are tools used in the workflow.",
@@ -1632,6 +1720,14 @@
       "last_seen": "2026-11-16",
       "url": "https://github.com/freeok/so-novel"
     },
+    "freestylefly/awesome-gpt-image-2": {
+      "description": "Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。",
+      "first_seen": "2026-12-11",
+      "full_name": "freestylefly/awesome-gpt-image-2",
+      "language": "JavaScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/freestylefly/awesome-gpt-image-2"
+    },
     "fujiwarachoki/supoclip": {
       "description": "An open-source OpusClip alternative",
       "first_seen": "2026-11-15",
@@ -1653,7 +1749,7 @@
       "first_seen": "2026-12-09",
       "full_name": "genspark-ai/genoffice",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/genspark-ai/genoffice"
     },
     "gentleman-programming/gentle-ai": {
@@ -1765,7 +1861,7 @@
       "first_seen": "2026-12-08",
       "full_name": "goharbor/harbor",
       "language": "Go",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/goharbor/harbor"
     },
     "gohugoio/hugo": {
@@ -1783,6 +1879,14 @@
       "language": "Go",
       "last_seen": "2026-12-08",
       "url": "https://github.com/golang/go"
+    },
+    "golangci/golangci-lint": {
+      "description": "Fast linters runner for Go",
+      "first_seen": "2026-12-11",
+      "full_name": "golangci/golangci-lint",
+      "language": "Go",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/golangci/golangci-lint"
     },
     "google-deepmind/mujoco": {
       "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
@@ -1808,12 +1912,20 @@
       "last_seen": "2026-12-04",
       "url": "https://github.com/google-research/paper-orchestra"
     },
+    "google/artemis": {
+      "description": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.",
+      "first_seen": "2026-12-11",
+      "full_name": "google/artemis",
+      "language": "Python",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/google/artemis"
+    },
     "google/ax": {
       "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
       "first_seen": "2026-11-16",
       "full_name": "google/ax",
       "language": "Go",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/google/ax"
     },
     "google/elephant-goldfish-model": {
@@ -1880,6 +1992,14 @@
       "last_seen": "2026-12-06",
       "url": "https://github.com/grafana/agento11y"
     },
+    "grafana/alloy": {
+      "description": "OpenTelemetry Collector distribution with programmable pipelines",
+      "first_seen": "2026-12-11",
+      "full_name": "grafana/alloy",
+      "language": "Go",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/grafana/alloy"
+    },
     "grafana/grafana": {
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "first_seen": "2026-12-08",
@@ -1893,15 +2013,23 @@
       "first_seen": "2026-12-08",
       "full_name": "grafana/loki",
       "language": "Go",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/grafana/loki"
+    },
+    "grafana/mcp-grafana": {
+      "description": "MCP server for Grafana",
+      "first_seen": "2026-12-11",
+      "full_name": "grafana/mcp-grafana",
+      "language": "Go",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/grafana/mcp-grafana"
     },
     "graphify-labs/graphify": {
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "first_seen": "2026-11-18",
       "full_name": "Graphify-Labs/graphify",
       "language": "Python",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/Graphify-Labs/graphify"
     },
     "gravitational/teleport": {
@@ -1997,7 +2125,7 @@
       "first_seen": "2026-12-08",
       "full_name": "halo-dev/halo",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/halo-dev/halo"
     },
     "hanliang97/matrixmedia": {
@@ -2032,6 +2160,14 @@
       "last_seen": "2026-12-08",
       "url": "https://github.com/hashicorp/vault"
     },
+    "hatchet-dev/hatchet": {
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "first_seen": "2026-12-11",
+      "full_name": "hatchet-dev/hatchet",
+      "language": "Go",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/hatchet-dev/hatchet"
+    },
     "headroomlabs-ai/headroom": {
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "first_seen": "2026-11-14",
@@ -2045,7 +2181,7 @@
       "first_seen": "2026-12-05",
       "full_name": "helm/helm",
       "language": "Go",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/helm/helm"
     },
     "henrygd/beszel": {
@@ -2077,7 +2213,7 @@
       "first_seen": "2026-12-09",
       "full_name": "hindsightai/hindsight",
       "language": "Python",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/hindsightai/hindsight"
     },
     "hisn00w/asu-skills": {
@@ -2135,6 +2271,14 @@
       "language": "Python",
       "last_seen": "2026-11-19",
       "url": "https://github.com/home-assistant/core"
+    },
+    "honojs/hono": {
+      "description": "Web framework built on Web Standards",
+      "first_seen": "2026-12-11",
+      "full_name": "honojs/hono",
+      "language": "TypeScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/honojs/hono"
     },
     "huggingface/transformers": {
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
@@ -2197,7 +2341,7 @@
       "first_seen": "2026-11-20",
       "full_name": "Imbad0202/academic-research-skills",
       "language": "Python",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/Imbad0202/academic-research-skills"
     },
     "infiniflow/ragflow": {
@@ -2213,7 +2357,7 @@
       "first_seen": "2026-12-05",
       "full_name": "Infisical/infisical",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/Infisical/infisical"
     },
     "internetarchive/openlibrary": {
@@ -2261,7 +2405,7 @@
       "first_seen": "2026-12-06",
       "full_name": "istio/istio",
       "language": "Go",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/istio/istio"
     },
     "itsplk/ps5-payload-manager": {
@@ -2309,7 +2453,7 @@
       "first_seen": "2026-12-08",
       "full_name": "jamiepine/voicebox",
       "language": "Python",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/jamiepine/voicebox"
     },
     "jaredpalmer/kev": {
@@ -2381,7 +2525,7 @@
       "first_seen": "2026-12-07",
       "full_name": "jesdga95/basalt",
       "language": "C++",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/jesdga95/basalt"
     },
     "jesseduffield/lazygit": {
@@ -2461,7 +2605,7 @@
       "first_seen": "2026-12-06",
       "full_name": "jundot/omlx",
       "language": "Python",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/jundot/omlx"
     },
     "k3s-io/k3s": {
@@ -2509,7 +2653,7 @@
       "first_seen": "2026-11-18",
       "full_name": "keycloak/keycloak",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/keycloak/keycloak"
     },
     "kksimp/mac.apk": {
@@ -2533,7 +2677,7 @@
       "first_seen": "2026-11-17",
       "full_name": "koala73/worldmonitor",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/koala73/worldmonitor"
     },
     "kopia/kopia": {
@@ -2573,7 +2717,7 @@
       "first_seen": "2026-11-17",
       "full_name": "kubernetes/kubernetes",
       "language": "Go",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/kubernetes/kubernetes"
     },
     "kubescape/kubescape": {
@@ -2609,12 +2753,20 @@
       "url": "https://github.com/kyverno/kyverno"
     },
     "langbot-app/langbot": {
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "first_seen": "2026-12-08",
       "full_name": "langbot-app/LangBot",
       "language": "Python",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/langbot-app/LangBot"
+    },
+    "langchain-ai/deepagents": {
+      "description": "The batteries-included agent harness.",
+      "first_seen": "2026-12-11",
+      "full_name": "langchain-ai/deepagents",
+      "language": "Python",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/langchain-ai/deepagents"
     },
     "langchain-ai/langgraph": {
       "description": "Build resilient agents.",
@@ -2647,6 +2799,22 @@
       "language": "JavaScript",
       "last_seen": "2026-12-07",
       "url": "https://github.com/laoma528/awesome-zhuiju-free"
+    },
+    "laravel/rust": {
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "first_seen": "2026-12-11",
+      "full_name": "laravel/rust",
+      "language": "TypeScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/laravel/rust"
+    },
+    "laravel/rust-framework": {
+      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+      "first_seen": "2026-12-11",
+      "full_name": "laravel/rust-framework",
+      "language": "Rust",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/laravel/rust-framework"
     },
     "larksuite/cli": {
       "description": "The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.",
@@ -2761,11 +2929,11 @@
       "url": "https://github.com/linguo2625469/workbuddy2api-panel"
     },
     "liteldev/levilauncher-android": {
-      "description": "LeviLauncher for Android",
+      "description": "The launcher for Minecraft: Bedrock Edition on Android",
       "first_seen": "2026-11-17",
       "full_name": "LiteLDev/LeviLauncher-Android",
       "language": "Java",
-      "last_seen": "2026-11-17",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/LiteLDev/LeviLauncher-Android"
     },
     "livekit/livekit": {
@@ -2853,7 +3021,7 @@
       "first_seen": "2026-12-08",
       "full_name": "magnitudedev/magnitude",
       "language": "Rust",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/magnitudedev/magnitude"
     },
     "maillab/cloud-mail": {
@@ -2863,6 +3031,14 @@
       "language": "JavaScript",
       "last_seen": "2026-11-17",
       "url": "https://github.com/maillab/cloud-mail"
+    },
+    "majidmanzarpour/threejs-game-skills": {
+      "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
+      "first_seen": "2026-12-11",
+      "full_name": "majidmanzarpour/threejs-game-skills",
+      "language": "Python",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/majidmanzarpour/threejs-game-skills"
     },
     "makeplane/plane": {
       "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
@@ -3080,6 +3256,14 @@
       "last_seen": "2026-11-19",
       "url": "https://github.com/Minglink/dsh-infinite-gen-5"
     },
+    "minimax-ai/minimax-code": {
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "first_seen": "2026-12-11",
+      "full_name": "MiniMax-AI/minimax-code",
+      "language": "TypeScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/MiniMax-AI/minimax-code"
+    },
     "misakano7545/workbuddy2api-panel": {
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "first_seen": "2026-12-06",
@@ -3101,7 +3285,7 @@
       "first_seen": "2026-11-14",
       "full_name": "mksglu/context-mode",
       "language": "JavaScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/mksglu/context-mode"
     },
     "ml-explore/mlx-lm": {
@@ -3225,11 +3409,11 @@
       "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills"
     },
     "multica-ai/multica": {
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "first_seen": "2026-11-14",
       "full_name": "multica-ai/multica",
       "language": "Go",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/multica-ai/multica"
     },
     "mvanhorn/last30days-skill": {
@@ -3309,7 +3493,7 @@
       "first_seen": "2026-11-14",
       "full_name": "netbirdio/netbird",
       "language": "Go",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/netbirdio/netbird"
     },
     "netty/netty": {
@@ -3373,7 +3557,7 @@
       "first_seen": "2026-11-18",
       "full_name": "nightly-labs/openbot",
       "language": "TypeScript",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/nightly-labs/openbot"
     },
     "niko1221/strata": {
@@ -3381,7 +3565,7 @@
       "first_seen": "2026-12-06",
       "full_name": "Niko1221/Strata",
       "language": "C++",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/Niko1221/Strata"
     },
     "node-red/node-red": {
@@ -3415,6 +3599,14 @@
       "language": "Java",
       "last_seen": "2026-12-09",
       "url": "https://github.com/NotHarshhaa/DevOps-Projects"
+    },
+    "nousresearch/hermes-agent": {
+      "description": "The agent that grows with you",
+      "first_seen": "2026-12-11",
+      "full_name": "NousResearch/hermes-agent",
+      "language": "Python",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/NousResearch/hermes-agent"
     },
     "nova-video-player/aos-avp": {
       "description": "NOVA opeN sOurce Video plAyer: main repository to build them all",
@@ -3511,6 +3703,22 @@
       "language": "HTML",
       "last_seen": "2026-12-05",
       "url": "https://github.com/op7418/guizang-ppt-skill"
+    },
+    "open-knowledge-format/open-knowledge-format": {
+      "description": "",
+      "first_seen": "2026-12-11",
+      "full_name": "open-knowledge-format/open-knowledge-format",
+      "language": "HTML",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/open-knowledge-format/open-knowledge-format"
+    },
+    "open-metadata/openmetadata": {
+      "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
+      "first_seen": "2026-12-11",
+      "full_name": "open-metadata/OpenMetadata",
+      "language": "Java",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/open-metadata/OpenMetadata"
     },
     "open-telemetry/opentelemetry-collector": {
       "description": "OpenTelemetry Collector",
@@ -3613,7 +3821,7 @@
       "first_seen": "2026-11-15",
       "full_name": "opensearch-project/OpenSearch",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/opensearch-project/OpenSearch"
     },
     "opentofu/opentofu": {
@@ -3701,7 +3909,7 @@
       "first_seen": "2026-12-07",
       "full_name": "PaperMC/Paper",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/PaperMC/Paper"
     },
     "parcha-ai/agentrun": {
@@ -3741,7 +3949,7 @@
       "first_seen": "2026-11-19",
       "full_name": "pingdotgg/t3code",
       "language": "TypeScript",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/pingdotgg/t3code"
     },
     "pkuflyingpig/cs-self-learning": {
@@ -3856,12 +4064,20 @@
       "last_seen": "2026-11-15",
       "url": "https://github.com/projectdiscovery/nuclei"
     },
+    "projectdiscovery/nuclei-templates": {
+      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
+      "first_seen": "2026-12-11",
+      "full_name": "projectdiscovery/nuclei-templates",
+      "language": "JavaScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/projectdiscovery/nuclei-templates"
+    },
     "prometheus/prometheus": {
       "description": "The Prometheus monitoring system and time series database.",
       "first_seen": "2026-12-08",
       "full_name": "prometheus/prometheus",
       "language": "Go",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/prometheus/prometheus"
     },
     "pugarte7/spanish-top-tech-companies": {
@@ -3885,7 +4101,7 @@
       "first_seen": "2026-11-14",
       "full_name": "PurpleDoubleD/locally-uncensored",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored"
     },
     "putyy/res-downloader": {
@@ -3957,7 +4173,7 @@
       "first_seen": "2026-12-08",
       "full_name": "rancher/rancher",
       "language": "Go",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/rancher/rancher"
     },
     "ravindu644/droidspaces-oss": {
@@ -4029,15 +4245,23 @@
       "first_seen": "2026-12-08",
       "full_name": "rohitg00/ai-engineering-from-scratch",
       "language": "Python",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    },
+    "rorygallagher2024/glasshouse": {
+      "description": "For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.",
+      "first_seen": "2026-12-11",
+      "full_name": "rorygallagher2024/glasshouse",
+      "language": "JavaScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/rorygallagher2024/glasshouse"
     },
     "ruvnet/ruflo": {
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "first_seen": "2026-12-08",
       "full_name": "ruvnet/ruflo",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/ruvnet/ruflo"
     },
     "s0ld13rr/pentestcode": {
@@ -4101,7 +4325,7 @@
       "first_seen": "2026-12-09",
       "full_name": "SeleniumHQ/selenium",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/SeleniumHQ/selenium"
     },
     "shanliuling/dsh-image-gen": {
@@ -4141,7 +4365,7 @@
       "first_seen": "2026-12-05",
       "full_name": "Shubhamsaboo/awesome-llm-apps",
       "language": "Python",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
     },
     "sickn33/agentic-awesome-skills": {
@@ -4245,7 +4469,7 @@
       "first_seen": "2026-11-18",
       "full_name": "stablyai/orca",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/stablyai/orca"
     },
     "starrocks/starrocks": {
@@ -4279,6 +4503,14 @@
       "language": "Python",
       "last_seen": "2026-12-04",
       "url": "https://github.com/superdesigndev/treg"
+    },
+    "superplanehq/superplane": {
+      "description": "Open source workflow engine for building and running your software factory.",
+      "first_seen": "2026-12-11",
+      "full_name": "superplanehq/superplane",
+      "language": "Go",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/superplanehq/superplane"
     },
     "sveltejs/svelte": {
       "description": "web development for the rest of us",
@@ -4453,7 +4685,7 @@
       "first_seen": "2026-11-14",
       "full_name": "thesysdev/openui",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/thesysdev/openui"
     },
     "thingsboard/thingsboard": {
@@ -4461,7 +4693,7 @@
       "first_seen": "2026-11-19",
       "full_name": "thingsboard/thingsboard",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/thingsboard/thingsboard"
     },
     "thu-maic/openmaic": {
@@ -4469,7 +4701,7 @@
       "first_seen": "2026-12-09",
       "full_name": "THU-MAIC/OpenMAIC",
       "language": "TypeScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/THU-MAIC/OpenMAIC"
     },
     "tianma-if/edgeever": {
@@ -4536,6 +4768,14 @@
       "last_seen": "2026-12-06",
       "url": "https://github.com/trailhq/Trail-Code"
     },
+    "trufflesecurity/trufflehog": {
+      "description": "Find, verify, and analyze leaked credentials",
+      "first_seen": "2026-12-11",
+      "full_name": "trufflesecurity/trufflehog",
+      "language": "Go",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/trufflesecurity/trufflehog"
+    },
     "trustwallet/assets": {
       "description": "A comprehensive, up-to-date collection of information about several thousands (!) of crypto tokens.",
       "first_seen": "2026-11-16",
@@ -4549,8 +4789,16 @@
       "first_seen": "2026-12-05",
       "full_name": "tt-a1i/archify",
       "language": "JavaScript",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/tt-a1i/archify"
+    },
+    "twbs/examples": {
+      "description": "Functional examples of using Bootstrap in common JS frameworks like Webpack, Parcel, Vite, and more!",
+      "first_seen": "2026-12-11",
+      "full_name": "twbs/examples",
+      "language": "HTML",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/twbs/examples"
     },
     "twentyhq/twenty": {
       "description": "The open alternative to Salesforce, designed for AI.",
@@ -4573,7 +4821,7 @@
       "first_seen": "2026-11-16",
       "full_name": "unslothai/unsloth",
       "language": "Python",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/unslothai/unsloth"
     },
     "unstructured-io/unstructured": {
@@ -4645,7 +4893,7 @@
       "first_seen": "2026-11-19",
       "full_name": "vercel/eve",
       "language": "TypeScript",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/vercel/eve"
     },
     "vercel/next.js": {
@@ -4757,7 +5005,7 @@
       "first_seen": "2026-12-05",
       "full_name": "VoltAgent/awesome-design-md",
       "language": null,
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/VoltAgent/awesome-design-md"
     },
     "vstorm-co/agenticos": {
@@ -4805,7 +5053,7 @@
       "first_seen": "2026-12-05",
       "full_name": "weave-os/router",
       "language": "Go",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/weave-os/router"
     },
     "web-platform-tests/wpt": {
@@ -4877,7 +5125,7 @@
       "first_seen": "2026-12-09",
       "full_name": "XiaomingX/ai-money-maker-handbook",
       "language": "CSS",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
     },
     "xiaoyouchr/ghost-downloader-3": {
@@ -4920,6 +5168,14 @@
       "last_seen": "2026-12-07",
       "url": "https://github.com/yc-software/qm"
     },
+    "ylianst/meshcentral": {
+      "description": "A complete web-based remote monitoring and management web site. Once setup you can install agents and perform remote desktop session to devices on the local network or over the Internet.",
+      "first_seen": "2026-12-11",
+      "full_name": "Ylianst/MeshCentral",
+      "language": "JavaScript",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/Ylianst/MeshCentral"
+    },
     "yuliskov/smarttube": {
       "description": "Browse media content with your own rules on Android TV",
       "first_seen": "2026-11-15",
@@ -4933,7 +5189,7 @@
       "first_seen": "2026-11-14",
       "full_name": "YunaiV/ruoyi-vue-pro",
       "language": "Java",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/YunaiV/ruoyi-vue-pro"
     },
     "yvoronoy/awesome-english": {
@@ -4957,8 +5213,24 @@
       "first_seen": "2026-11-18",
       "full_name": "ZCShou/GoGoGo",
       "language": "Java",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-11",
       "url": "https://github.com/ZCShou/GoGoGo"
+    },
+    "zed-0xff/zombiebuddy": {
+      "description": "Java agent framework for Project Zomboid that enables runtime bytecode patching using ByteBuddy. Annotation-based API for modding game classes without source code access.",
+      "first_seen": "2026-12-11",
+      "full_name": "zed-0xff/ZombieBuddy",
+      "language": "Java",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/zed-0xff/ZombieBuddy"
+    },
+    "zed-industries/gpui": {
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "first_seen": "2026-12-11",
+      "full_name": "zed-industries/gpui",
+      "language": "Rust",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/zed-industries/gpui"
     },
     "zed-industries/zed": {
       "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
@@ -4999,6 +5271,14 @@
       "language": "Python",
       "last_seen": "2026-12-08",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+    },
+    "zitadel/zitadel": {
+      "description": "ZITADEL - Identity infrastructure, simplified for you.",
+      "first_seen": "2026-12-11",
+      "full_name": "zitadel/zitadel",
+      "language": "Go",
+      "last_seen": "2026-12-11",
+      "url": "https://github.com/zitadel/zitadel"
     },
     "zulip/zulip": {
       "description": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
